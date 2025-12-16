@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 500px;
+    margin: 40px auto;
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 8px;
+    margin-right: 5px;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+li {
+    margin: 8px 0;
+}
+
+.remover {
+    margin-left: 10px;
+    color: white;
+    background-color: red;
+    border: none;
+    padding: 4px 8px;
+}
